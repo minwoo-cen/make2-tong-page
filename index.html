@@ -809,6 +809,32 @@ body{
   z-index: 3;
   pointer-events: none;
 }
+
+/* S1 상단 소원지 버튼 */
+.s1-cta-top{
+  display:inline-flex;align-items:center;gap:10px;
+  background:rgba(232,160,32,0.15);
+  color:var(--gold);
+  border:1.5px solid rgba(232,160,32,0.55);
+  font-family:"Gothic A1",sans-serif;font-weight:900;
+  font-size:14px;padding:13px 26px;border-radius:100px;
+  text-decoration:none;letter-spacing:0.05em;
+  opacity:0;animation:fUp 0.6s ease forwards 1s;
+  transition:background 0.2s,transform 0.15s,box-shadow 0.2s;
+  backdrop-filter:blur(4px);
+  margin-bottom:6px;
+}
+.s1-cta-top:active{transform:scale(0.96)}
+.s1-cta-top:hover{
+  background:rgba(232,160,32,0.28);
+  box-shadow:0 0 20px rgba(232,160,32,0.35);
+}
+.cta-arr{
+  display:inline-block;width:14px;height:14px;
+  border-right:2.5px solid var(--gold);
+  border-bottom:2.5px solid var(--gold);
+  transform:rotate(-45deg);
+}
 </style>
 </head>
 <body>
@@ -861,6 +887,11 @@ body{
     <span class="s1-year">2026 두레이음</span>
     <h1 class="s1-big"><span class="s1-big-wrap" id="bounce-wrap"><span class="bounce-char" data-text="통">통</span><span class="bounce-char" data-text="통">통</span><span class="bounce-char" data-text="통">통</span></span><sup style="opacity:0;animation:fUp 0.4s ease forwards 1.6s">✦</sup><br><span class="ac" id="glitch-han" style="opacity:0;animation:fUp 0.6s cubic-bezier(0.16,1,0.3,1) forwards 0.8s">한마당</span></h1>
     <p class="s1-sub">이 땅의 모든 생산의 현장에서<br>묵묵히 생활재를 만들고 지켜온<br>두레 생산자와 소비자가<br>올해도 반가운 얼굴로 만납니다</p>
+    <a href="https://forms.gle/cAdQyT9NZyDZwcLj6"
+       target="_blank" rel="noopener noreferrer"
+       class="s1-cta-top">
+      ✏️&nbsp; 소원지 쓰러 가기 <span class="cta-arr"></span>
+    </a>
     <div class="scrhint"><span>SCROLL</span><div class="scr-line"></div></div>
   </div>
 </section>
